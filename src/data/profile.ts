@@ -266,7 +266,6 @@ export const projects: {
     tags: ["Node.js", "Express", "MongoDB", "EJS"],
     highlights: ["5 role-based user types", "Auto-synced balances & stock"],
     featured: true,
-    github: `${GH}/shoppingmmt`,
     accent: "from-teal-500 to-cyan-500",
   },
   {
@@ -276,7 +275,6 @@ export const projects: {
     category: "Full-Stack",
     tags: ["MERN", "React", "Express", "MongoDB"],
     featured: true,
-    github: `${GH}/Nest`,
     accent: "from-orange-500 to-red-500",
   },
   {
@@ -325,7 +323,6 @@ export const projects: {
     description: "Learning management app with outcomes management, assessment tools and student tracking.",
     category: "Frontend",
     tags: ["Next.js", "TypeScript", "Tailwind"],
-    github: `${GH}/unilearn`,
     accent: "from-blue-500 to-indigo-500",
   },
   {
